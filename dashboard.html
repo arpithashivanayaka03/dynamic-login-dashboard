@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>User Dashboard</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body id="body">
+
+<div class="dashboard">
+
+<button class="toggle-btn" onclick="toggleMode()">🌙 Dark Mode</button>
+
+<div class="avatar" id="avatar"></div>
+
+<h1 id="welcome"></h1>
+
+<div class="card">
+<h3>Profile</h3>
+<p id="user"></p>
+</div>
+
+<div class="card">
+<h3>Login Status</h3>
+<p>Successfully Logged In</p>
+</div>
+
+<div class="card">
+<h3>Login Count</h3>
+<p id="count"></p>
+</div>
+
+<div class="card">
+<h3>Date</h3>
+<p id="date"></p>
+</div>
+
+<br>
+
+<button onclick="logout()">Logout</button>
+
+</div>
+
+<script>
+
+let username = localStorage.getItem("username");
+let loginCount = localStorage.getItem("loginCount");
+
+document.getElementById("welcome").innerHTML =
+"Welcome " + username + "!";
+
+document.getElementById("user").innerHTML =
+"User: " + username;
+
+document.getElementById("count").innerHTML =
+loginCount + " Times Logged In";
+
+document.getElementById("date").innerHTML =
+new Date().toDateString();
+
+/* Avatar Initial */
+
+let initial = username.charAt(0).toUpperCase();
+document.getElementById("avatar").innerHTML = initial;
+
+/* Dark Mode Toggle */
+
+function toggleMode(){
+document.body.classList.toggle("dark-mode");
+}
+
+function logout(){
+localStorage.removeItem("username");
+window.location.href="index.html";
+}
+
+</script>
+
+</body>
+</html>

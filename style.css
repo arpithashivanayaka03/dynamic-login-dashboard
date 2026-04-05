@@ -1,0 +1,123 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial;
+}
+
+body{
+background:linear-gradient(135deg,#667eea,#764ba2);
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+}
+
+/* Login */
+
+.login-container{
+background:white;
+padding:40px;
+width:350px;
+border-radius:15px;
+text-align:center;
+box-shadow:0 10px 30px rgba(0,0,0,0.2);
+}
+
+/* Dashboard */
+
+.dashboard{
+background:white;
+padding:40px;
+width:420px;
+border-radius:15px;
+text-align:center;
+box-shadow:0 10px 30px rgba(0,0,0,0.2);
+position:relative;
+}
+
+/* Avatar */
+
+.avatar{
+width:80px;
+height:80px;
+border-radius:50%;
+background:#667eea;
+color:white;
+font-size:36px;
+display:flex;
+justify-content:center;
+align-items:center;
+margin:0 auto 20px;
+font-weight:bold;
+}
+
+/* Cards */
+
+.card{
+background:#f4f6fb;
+padding:15px;
+margin:10px 0;
+border-radius:10px;
+}
+
+/* Input */
+
+input{
+width:260px;
+padding:12px;
+border-radius:8px;
+border:1px solid #ccc;
+}
+
+/* Buttons */
+
+button{
+margin-top:10px;
+padding:12px 25px;
+border:none;
+border-radius:8px;
+background:#667eea;
+color:white;
+font-size:16px;
+cursor:pointer;
+}
+
+button:hover{
+background:#5a67d8;
+}
+
+/* Error */
+
+#error{
+color:red;
+margin-top:10px;
+}
+
+/* Dark Mode */
+
+.dark-mode{
+background:#1e1e1e;
+color:white;
+}
+
+.dark-mode .dashboard{
+background:#2c2c2c;
+}
+
+.dark-mode .card{
+background:#3a3a3a;
+color:white;
+}
+
+.toggle-btn{
+position:absolute;
+top:20px;
+right:20px;
+padding:8px 15px;
+background:black;
+color:white;
+border:none;
+border-radius:6px;
+cursor:pointer;
+}
